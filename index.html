@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio – Technical Product Designer</title>
+  <meta name="description" content="Portfolio von [Dein Name] – Technical Product Designer mit Hintergrund in BWL, Marketing und Informatik.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=DM+Mono:wght@300;400;500&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- Screenreader: Seitenübersicht -->
+<h1 class="sr-only">Portfolio – Technical Product Designer</h1>
+
+<!-- Skip-Link für Tastaturnutzer -->
+<a href="#main-content" class="skip-link">Zum Hauptinhalt springen</a>
+
+<!-- PAGE TRANSITION OVERLAY -->
+<div id="page-veil" aria-hidden="true"></div>
+
+<!-- SCROLL PROGRESS -->
+<div id="progress" role="progressbar" aria-label="Scrollfortschritt" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100"></div>
+
+<!-- CUSTOM CURSOR (dekorativ, kein Inhalt) -->
+<div id="cur" aria-hidden="true"></div>
+<div id="cur-r" aria-hidden="true"></div>
+
+<!-- NAVIGATION -->
+<nav aria-label="Hauptnavigation">
+  <div class="nav-logo" aria-hidden="true"><b>//</b> Portfolio</div>
+  <ul class="nav-links">
+    <li><a href="#work">Projekte</a></li>
+    <li><a href="#about">Über mich</a></li>
+    <li><a href="#process">Prozess</a></li>
+    <li><a href="#contact">Kontakt</a></li>
+  </ul>
+  <button id="theme-toggle" aria-label="Farbmodus wechseln" title="Light / Dark Mode">
+    <svg id="icon-moon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+    <svg id="icon-sun" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display:none"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+  </button>
+</nav>
+
+<!-- HAUPTINHALT -->
+<main id="main-content">
+
+  <!-- HERO -->
+  <section class="hero" aria-label="Einleitung">
+    <div class="hero-left">
+      <p class="eyebrow">Technical Product Designer</p>
+      <h2 class="hero-h1">
+        Design<br>
+        trifft <em>Logik.</em><br>
+        <span class="gr">Kreativität</span><br>
+        trifft Code.
+      </h2>
+      <p class="hero-sub">
+        Ich verbinde kreatives Gestalten mit technischem Denken —
+        und erschaffe Interfaces die sowohl schön als auch durchdacht sind.
+      </p>
+      <div class="cta-row">
+        <a href="#work" class="btn-p">Projekte ansehen</a>
+        <a href="#contact" class="btn-s">Kontakt</a>
+      </div>
+
+      <!-- Stats — Desktop & Mobile -->
+      <div class="hero-stats" aria-label="Kurzübersicht">
+        <div class="stat">
+          <span class="stat-num" data-target="3">0</span>
+          <span class="stat-label">Abschlüsse</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num" data-target="2">0</span>
+          <span class="stat-label">Jahre Erfahrung</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num" data-target="14">0</span>
+          <span class="stat-label">Skills</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-right" aria-hidden="true">
+      <canvas id="heroCanvas"></canvas>
+      <div class="big-num">01</div>
+      <div class="scroll-ind">
+        <div class="scroll-line"></div>
+        <span class="scroll-txt">Scroll</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS TICKER -->
+  <div class="ticker" aria-label="Skills-Übersicht" role="marquee">
+    <div class="ticker-t" aria-hidden="true">
+      <span class="t-item">UX Design <span class="t-dot">✦</span></span>
+      <span class="t-item">Figma <span class="t-dot">✦</span></span>
+      <span class="t-item">Prototyping <span class="t-dot">✦</span></span>
+      <span class="t-item">Frontend Dev <span class="t-dot">✦</span></span>
+      <span class="t-item">Gamification <span class="t-dot">✦</span></span>
+      <span class="t-item">Design Systems <span class="t-dot">✦</span></span>
+      <span class="t-item">User Research <span class="t-dot">✦</span></span>
+      <span class="t-item">Wireframing <span class="t-dot">✦</span></span>
+      <span class="t-item">Product Strategy <span class="t-dot">✦</span></span>
+      <span class="t-item">UX Design <span class="t-dot">✦</span></span>
+      <span class="t-item">Figma <span class="t-dot">✦</span></span>
+      <span class="t-item">Prototyping <span class="t-dot">✦</span></span>
+      <span class="t-item">Frontend Dev <span class="t-dot">✦</span></span>
+      <span class="t-item">Gamification <span class="t-dot">✦</span></span>
+      <span class="t-item">Design Systems <span class="t-dot">✦</span></span>
+      <span class="t-item">User Research <span class="t-dot">✦</span></span>
+      <span class="t-item">Wireframing <span class="t-dot">✦</span></span>
+      <span class="t-item">Product Strategy <span class="t-dot">✦</span></span>
+    </div>
+  </div>
+
+  <!-- ABOUT -->
+  <section class="about section-wrap" id="about" aria-labelledby="about-heading">
+    <p class="sec-tag" aria-hidden="true">Über mich</p>
+    <div>
+      <!-- Avatar + Name -->
+      <div class="about-avatar">
+        <img src="img/avatar.png" alt="Avatar von Melina Jammas" class="avatar-img">
+        <div>
+          <div class="avatar-name">Melina Jammas</div>
+          <div class="avatar-title">Technical Product Designer</div>
+        </div>
+      </div>
+
+      <h2 id="about-heading">
+        Ich baue Dinge<br>
+        die <em>funktionieren</em><br>
+        und <span class="gr">begeistern.</span>
+      </h2>
+      <p>
+        Mit einem Hintergrund in BWL, Marketing, Wirtschaftsinformatik und praktischer Informatik
+        bringe ich eine seltene Kombination mit: Ich verstehe Nutzerbedürfnisse, Business-Ziele
+        und technische Machbarkeit — gleichzeitig.
+      </p>
+      <p>
+        Ob digitale Plattformen, gamifizierte Systeme oder komplexe Interfaces —
+        ich gestalte mit Absicht. Strukturiert, kreativ, und immer mit dem Nutzer im Blick.
+      </p>
+
+      <!-- Skill Filters -->
+      <div class="skill-filters" id="skillFilters" role="group" aria-label="Skills filtern">
+        <button class="sf-btn active" data-filter="all" aria-pressed="true">Alle</button>
+        <button class="sf-btn" data-filter="design" aria-pressed="false">Design</button>
+        <button class="sf-btn" data-filter="tech" aria-pressed="false">Tech</button>
+        <button class="sf-btn" data-filter="business" aria-pressed="false">Business</button>
+        <button class="sf-btn" data-filter="ai" aria-pressed="false">AI</button>
+      </div>
+
+      <ul class="skills" id="skillGrid" aria-label="Meine Skills">
+        <li class="chip" data-cat="design">Figma</li>
+        <li class="chip" data-cat="design">Wireframing</li>
+        <li class="chip" data-cat="design">Prototyping</li>
+        <li class="chip" data-cat="design">Design Systems</li>
+        <li class="chip" data-cat="design">Information Architecture</li>
+        <li class="chip" data-cat="design">User Research</li>
+        <li class="chip g" data-cat="tech">HTML</li>
+        <li class="chip g" data-cat="tech">CSS</li>
+        <li class="chip g" data-cat="tech">JavaScript</li>
+        <li class="chip g" data-cat="tech">Typescript</li>
+        <li class="chip g" data-cat="tech">Java</li>
+        <li class="chip g" data-cat="tech">React</li>
+        <li class="chip g" data-cat="tech">GitHub</li>
+        <li class="chip b" data-cat="business">BWL</li>
+        <li class="chip b" data-cat="business">Marketing</li>
+        <li class="chip b" data-cat="business">Wirtschaftsinformatik</li>
+        <li class="chip b" data-cat="business">Gamification</li>
+        <li class="chip b" data-cat="business">Produktstrategien</li>
+        <li class="chip p" data-cat="ai">Prompt Engineering</li>
+        <li class="chip p" data-cat="ai">AI-assisted Design</li>
+        <li class="chip p" data-cat="ai">AI-assisted Development</li>
+        <li class="chip p" data-cat="ai">LLM Tools</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- WORK -->
+  <section class="work section-wrap" id="work" aria-labelledby="work-heading">
+    <div class="sec-head">
+      <div>
+        <p class="sec-tag" style="margin-bottom: .6rem" aria-hidden="true">Ausgewählte Projekte</p>
+        <h2 id="work-heading">Meine <em>Arbeit</em></h2>
+      </div>
+    </div>
+    <div class="grid stagger">
+
+      <!-- Project 01 -->
+      <article class="card feat" aria-label="Projekt: Studienplattform für gamifizierte klinische Assessments">
+        <div class="card-vis" aria-hidden="true" style="overflow:hidden;position:relative;">
+          <div class="card-bg bg-terra"></div>
+          <div style="position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:1rem;gap:1.5rem;">
+            <img
+              src="img/rvlt_wireframe.png"
+              alt="Wireframe der RAVLT Studienplattform"
+              style="width:85%;border-radius:6px;box-shadow:0 6px 20px rgba(0,0,0,.5);transition:transform .6s ease;"
+              class="card-screenshot"
+            >
+            <img
+              src="img/ravlt.png"
+              alt="Screenshot der RAVLT Studienplattform"
+              style="width:85%;border-radius:6px;box-shadow:0 6px 20px rgba(0,0,0,.5);transition:transform .6s ease;"
+              class="card-screenshot"
+            >
+          </div>
+          <div style="position:absolute;inset:0;box-shadow:inset 0 0 40px rgba(20,14,8,.8);pointer-events:none;"></div>
+        </div>
+        <div class="card-body">
+          <p class="card-num">01 — Bachelor-Thesis</p>
+          <h3 class="card-title">RAVLT Studienplattform</h3>
+          <p class="card-desc">
+            Entwicklung einer Studienplattform für gamifizierte, sprachbasierte klinische Assessments —
+            umgesetzt am Rey Auditory Verbal Learning Test. In Zusammenarbeit mit ki:elements,
+            einem Unternehmen für Sprachbiomarker. HTW des Saarlandes, B.Sc. Praktische Informatik.
+          </p>
+          <ul class="tags" aria-label="Tags">
+            <li class="tag">UX Research</li>
+            <li class="tag">Gamification</li>
+            <li class="tag g">Webanwendung</li>
+            <li class="tag g">JavaScript</li>
+            <li class="tag p">Sprachbiomarker</li>
+          </ul>
+        </div>
+      </article>
+
+      <!-- Project 02 -->
+      <article class="card" aria-label="Projekt: Urlaubsplaner Chrome Extension" onclick="window.open('https://chromewebstore.google.com/detail/mein-urlaubsplaner/flkaolmealenhbchcbgfjebodjjblgck?hl=de','_blank')" style="cursor:pointer;">
+        <div class="card-vis" aria-hidden="true" style="overflow:hidden;position:relative;">
+          <!-- Creme Hintergrund -->
+          <div style="position:absolute;inset:0;background:radial-gradient(ellipse at 50% 40%,rgba(242,235,224,.15) 0%,transparent 70%),linear-gradient(140deg,#1a160e 0%,#141210 100%);"></div>
+          <!-- Screenshot zentriert -->
+          <div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;padding:1.2rem;">
+            <img
+              src="img/urlaubsplaner_summer.png"
+              alt="Urlaubsplaner Screenshot"
+              style="width:85%;border-radius:8px;box-shadow:0 12px 40px rgba(0,0,0,.6);transition:transform .6s ease;"
+              class="card-screenshot"
+            >
+          </div>
+          <!-- Rand-Vignette für weichen Übergang -->
+          <div style="position:absolute;inset:0;box-shadow:inset 0 0 40px rgba(20,18,14,.8);pointer-events:none;border-radius:0;"></div>
+        </div>
+        <div class="card-body">
+          <p class="card-num">02 — Chrome Extension</p>
+          <h3 class="card-title">Urlaubsplaner</h3>
+          <p class="card-desc">Chrome Extension mit Countdown, kategorisierter Packliste, regelbasiertem Assistenten via JSON, Notizen und anpassbaren Themes.</p>
+          <ul class="tags" aria-label="Tags">
+            <li class="tag g">Chrome Extension</li>
+            <li class="tag g">JavaScript</li>
+            <li class="tag g">JSON</li>
+            <li class="tag">UX Design</li>
+          </ul>
+        </div>
+      </article>
+
+      <!-- Project 03 -->
+      <article class="card" aria-label="Projekt: Portfolio Website">
+        <div class="card-vis" aria-hidden="true">
+          <div class="card-bg bg-gold"></div>
+          <div class="card-inner">
+            <div style="width:80%;display:flex;flex-direction:column;gap:.5rem;">
+              <!-- Nav Bar Mockup -->
+              <div style="background:rgba(242,235,224,.06);border:1px solid rgba(242,235,224,.1);border-radius:4px;padding:.4rem .7rem;display:flex;justify-content:space-between;align-items:center;">
+                <div style="height:3px;width:20%;background:rgba(184,135,58,.6);border-radius:2px;"></div>
+                <div style="display:flex;gap:.3rem;">
+                  <div style="height:3px;width:18px;background:rgba(242,235,224,.2);border-radius:2px;"></div>
+                  <div style="height:3px;width:18px;background:rgba(242,235,224,.2);border-radius:2px;"></div>
+                  <div style="height:3px;width:18px;background:rgba(242,235,224,.2);border-radius:2px;"></div>
+                </div>
+              </div>
+              <!-- Hero Text Mockup -->
+              <div style="padding:.4rem .2rem;">
+                <div style="height:8px;width:75%;background:rgba(242,235,224,.5);border-radius:2px;margin-bottom:.4rem;"></div>
+                <div style="height:8px;width:60%;background:rgba(184,135,58,.5);border-radius:2px;margin-bottom:.4rem;"></div>
+                <div style="height:8px;width:50%;background:rgba(107,155,110,.4);border-radius:2px;margin-bottom:.4rem;"></div>
+                <div style="height:8px;width:65%;background:rgba(242,235,224,.5);border-radius:2px;margin-bottom:.7rem;"></div>
+                <div style="display:flex;gap:.4rem;">
+                  <div style="height:14px;width:60px;background:rgba(184,135,58,.5);border-radius:2px;"></div>
+                  <div style="height:14px;width:45px;background:rgba(242,235,224,.1);border:1px solid rgba(242,235,224,.2);border-radius:2px;"></div>
+                </div>
+              </div>
+              <!-- Skill Chips Mockup -->
+              <div style="display:flex;flex-wrap:wrap;gap:.3rem;">
+                <div style="height:10px;width:35px;background:rgba(184,135,58,.25);border:1px solid rgba(184,135,58,.3);border-radius:2px;"></div>
+                <div style="height:10px;width:28px;background:rgba(107,155,110,.2);border:1px solid rgba(107,155,110,.3);border-radius:2px;"></div>
+                <div style="height:10px;width:40px;background:rgba(196,96,122,.2);border:1px solid rgba(196,96,122,.3);border-radius:2px;"></div>
+                <div style="height:10px;width:32px;background:rgba(74,127,165,.2);border:1px solid rgba(74,127,165,.3);border-radius:2px;"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="card-body">
+          <p class="card-num">03 — Portfolio</p>
+          <h3 class="card-title">Diese Website</h3>
+          <p class="card-desc">Design und Entwicklung meines eigenen Portfolios — von der Konzeption über das UI-Design bis zur barrierefreien Umsetzung in HTML, CSS und JavaScript.</p>
+          <ul class="tags" aria-label="Tags">
+            <li class="tag">UX Design</li>
+            <li class="tag g">HTML / CSS / JS</li>
+            <li class="tag">Dark / Light Mode</li>
+            <li class="tag g">Accessibility</li>
+          </ul>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section class="process section-wrap" id="process" aria-labelledby="process-heading">
+    <div class="sec-head">
+      <div>
+        <p class="sec-tag" style="margin-bottom: .6rem" aria-hidden="true">Wie ich arbeite</p>
+        <h2 id="process-heading">Mein <em>Prozess</em></h2>
+      </div>
+    </div>
+    <ol class="steps stagger" aria-label="Designprozess">
+      <li class="step">
+        <p class="step-n" aria-hidden="true">01</p>
+        <h3 class="step-t">Verstehen</h3>
+        <p class="step-d">Ich beginne mit dem Problem, nicht der Lösung. Research, Nutzergespräche, Kontext.</p>
+      </li>
+      <li class="step">
+        <p class="step-n" aria-hidden="true">02</p>
+        <h3 class="step-t">Strukturieren</h3>
+        <p class="step-d">Information Architecture, User Flows, Wireframes. Logik kommt vor Ästhetik.</p>
+      </li>
+      <li class="step">
+        <p class="step-n" aria-hidden="true">03</p>
+        <h3 class="step-t">Gestalten</h3>
+        <p class="step-d">High-Fidelity Design in Figma. Jedes Detail hat einen Grund.</p>
+      </li>
+      <li class="step">
+        <p class="step-n" aria-hidden="true">04</p>
+        <h3 class="step-t">Testen</h3>
+        <p class="step-d">Prototypen, Feedback, Iteration. Design ist nie fertig — nur besser.</p>
+      </li>
+    </ol>
+  </section>
+</main>
+
+<!-- IMPRESSUM -->
+<section id="impressum" aria-labelledby="impressum-heading">
+  <div class="impressum-inner">
+    <p class="sec-tag" style="margin-bottom: 1.5rem" aria-hidden="true">Impressum</p>
+    <h2 id="impressum-heading">Angaben gem. §5 TMG</h2>
+    <div class="impressum-body">
+      <p>
+        <span class="imp-label">Name</span>
+        Melina Jammas
+      </p>
+      <p>
+        <span class="imp-label">Anschrift</span>
+        Althansstr. 16<br>
+        66333 Völklingen<br>
+        Deutschland
+      </p>
+      <p>
+        <span class="imp-label">Kontakt</span>
+        E-Mail: <a href="mailto:mjammas@gmx-topmail.de">mjammas@gmx-topmail.de</a>
+      </p>
+      <p>
+        <span class="imp-label">Hinweis</span>
+        Diese Website dient ausschließlich der persönlichen Vorstellung als Technical Product Designer.
+        Es werden keine Waren oder Dienstleistungen angeboten.
+      </p>
+      <p>
+        <span class="imp-label">Haftung für Inhalte</span>
+        Als Betreiber dieser Website bin ich gemäß § 7 Abs. 1 TMG für eigene Inhalte verantwortlich.
+        Eine Haftung für externe Links besteht nicht.
+      </p>
+    </div>
+    <a href="#" onclick="toggleImpressum(false); return false;" class="btn-s" style="display: inline-block; margin-top: 2.5rem" aria-label="Zurück zur Hauptseite">← Zurück</a>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer aria-label="Seitenfuß">
+  <p class="f-copy">© 2026 — Technical Product Designer</p>
+  <div class="f-links" aria-label="Footer-Links">
+    <a href="https://www.linkedin.com/in/melina-jammas-996a20217" aria-label="LinkedIn-Profil">LinkedIn</a>
+    <a href="https://github.com/MJammas" aria-label="GitHub-Profil">GitHub</a>
+    <a href="#impressum" onclick="toggleImpressum(true); return false;" aria-label="Impressum anzeigen">Impressum</a>
+  </div>
+</footer>
+
+<button id="scroll-top" aria-label="Nach oben scrollen" title="Nach oben">
+  <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <polyline points="18 15 12 9 6 15"></polyline>
+  </svg>
+</button>
+
+<script src="js/app.js"></script>
+</body>
+</html>
